@@ -1,0 +1,57 @@
+# Gradle
+.gradle/
+build/
+out/
+classes/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# Eclipse
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.recommenders
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Minecraft / Forge / Mod
+run/
+runs/
+logs/
+crash-reports/
+saves/
+world/
+worlds/
+usernamecache.json
+knownkeys.txt
+mods/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# 生成リソース（data gen 出力）
+src/generated/
+
+# ログファイル
+*.log
+
+# 一時ファイル
+*.tmp
+*.temp

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "aeroprops:block/propeller_dummy"
+    }
+  }
+}

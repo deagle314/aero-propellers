@@ -1,0 +1,10 @@
+{
+  "itemGroup.aeroprops": "Aero Propellers",
+  "block.aeroprops.small_wood_propeller": "小型木製プロペラ",
+  "block.aeroprops.small_metal_propeller": "小型金属プロペラ",
+  "block.aeroprops.medium_wood_propeller": "中型木製プロペラ",
+  "block.aeroprops.medium_metal_propeller": "中型金属プロペラ",
+  "block.aeroprops.large_wood_propeller": "大型木製プロペラ",
+  "block.aeroprops.large_metal_propeller": "大型金属プロペラ",
+  "block.aeroprops.propeller_dummy": "プロペラダミー"
+}

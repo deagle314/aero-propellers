@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "aeroprops:block/medium_metal_propeller",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "aeroprops:block/medium_metal_propeller",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "aeroprops:block/medium_metal_propeller",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "aeroprops:block/medium_metal_propeller",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "aeroprops:block/medium_metal_propeller"
+    },
+    "facing=west": {
+      "model": "aeroprops:block/medium_metal_propeller",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

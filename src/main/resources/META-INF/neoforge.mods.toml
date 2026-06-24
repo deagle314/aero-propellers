@@ -1,0 +1,50 @@
+modLoader="javafml"
+loaderVersion="${neoforge_loader_version_range}"
+license="All Rights Reserved"
+issueTrackerURL="https://example.invalid/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="aeroprops"
+description='''
+Aero Propellers - 20世紀風大型航空機用プロペラ (Phase 3: Sable 物理連携)
+'''
+
+# Phase 3: Sable 物理連携を有効化。Sable を required に昇格。
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neoforge_version}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="create"
+    type="required"
+    versionRange="${create_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="flywheel"
+    type="required"
+    versionRange="${flywheel_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="sable"
+    type="required"
+    versionRange="${sable_version_range}"
+    ordering="NONE"
+    side="BOTH"

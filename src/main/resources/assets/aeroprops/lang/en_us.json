@@ -1,0 +1,10 @@
+{
+  "itemGroup.aeroprops": "Aero Propellers",
+  "block.aeroprops.small_wood_propeller": "Small Wooden Propeller",
+  "block.aeroprops.small_metal_propeller": "Small Metal Propeller",
+  "block.aeroprops.medium_wood_propeller": "Medium Wooden Propeller",
+  "block.aeroprops.medium_metal_propeller": "Medium Metal Propeller",
+  "block.aeroprops.large_wood_propeller": "Large Wooden Propeller",
+  "block.aeroprops.large_metal_propeller": "Large Metal Propeller",
+  "block.aeroprops.propeller_dummy": "Propeller Dummy"
+}
